@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="container w-50 text-center p-4 mt-5 border border-1 shadow bg-secondary ">
+<h1>Welcome to employee home page</h1>
+    <!-- {% if user.is_authenticated %}
+        {{user.username}}
+    {% else %}
+     guest
+    {% endif %} -->
+    {% if user.is_authenticated %}
+        {{user.email}}
+    {% else %}
+        guest
+    {% endif %}
+</div>
+<img src="{% static 'images/images_employee.jpg' %}" height="700px;">
+{% endblock %}

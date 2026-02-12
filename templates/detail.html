@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container w-50 p-4 border border-1 shadow">
+    <h1>Employee Details</h1>
+    <table class="table table-bordered">
+        <tr>
+            <th>Emp Id</th>
+            <td>{{employee.emp_id}}</td>
+        </tr>
+        <tr>
+            <th>Emp Name</th>
+            <td>{{employee.emp_name}}</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td>{{employee.email}}</td>
+        </tr>
+        <tr>
+            <th>Phone Number</th>
+            <td>{{employee.phone_number}}</td>
+        </tr>
+        <tr>
+            <th>Designation</th>
+            <td>{{employee.designation}}</td>
+        </tr>
+        <tr>
+            <th>Salary</th>
+            <td>{{employee.salary}}</td>
+        </tr>
+        <tr>
+            <th>Image</th>
+            <td><img src="{{employee.image.url}}" height="100px" width="100px"></td>
+        </tr>
+    </table>
+</div>
+{% endblock %}
